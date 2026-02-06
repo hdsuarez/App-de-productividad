@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>App de Productividad</title>
+
+    <!-- Conectamos el archivo CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- CONTENEDOR PRINCIPAL DE LA APP -->
+    <div class="app">
+
+        <!-- TÍTULO -->
+        <h1>📝 App de Productividad</h1>
+
+        <!-- SECCIÓN DE FRASE MOTIVACIONAL -->
+        <div class="frase">
+            <!-- Aquí se mostrará la frase traída desde la API -->
+            <p id="texto-frase">Cargando frase motivacional...</p>
+            <p id="autor-frase"></p>
+
+            <!-- Botón para pedir una nueva frase -->
+            <button id="nueva-frase">Nueva frase</button>
+        </div>
+
+        <!-- SECCIÓN DE TAREAS -->
+        <div class="tareas">
+
+            <!-- Input para escribir una tarea -->
+            <input type="text" id="input-tarea" placeholder="Escribe una tarea">
+
+            <!-- Botón para agregar la tarea -->
+            <button id="agregar-tarea">Agregar</button>
+
+            <!-- Lista donde se mostrarán las tareas -->
+            <ul id="lista-tareas"></ul>
+
+        </div>
+
+    </div>
+
+    <!-- Conectamos el archivo JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
